@@ -1,1 +1,1 @@
-Welcome to the Electrical-Calculator wiki!
+То как пользоваться приложением можете ознакомиться тут **[Как использовать приложение?](https://github.com/MrForey/Electrical-Calculator/wiki/Как-использовать-приложение%3F)**
